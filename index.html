@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECH ZONE — Premium Tablet E-Commerce Store in Pakistan</title>
+  <meta name="description" content="Explore Technology. Experience Innovation. Shop flagship tablets from Samsung, Apple, Xiaomi, Lenovo & OnePlus in Pakistan with PKR pricing and nationwide delivery.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Animation -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-ring"></div>
+    <span style="font-family:var(--font-display);letter-spacing:0.14em;font-size:0.85rem;color:var(--accent-bright);">TECH ZONE</span>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="TECH ZONE Home">
+        <span class="brand-mark">TZ</span>
+        <span>TECH <em>ZONE</em></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Tablets</a>
+        <a href="#categories">Categories</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-search">
+        <form>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" placeholder="Search tablets..." aria-label="Search tablets">
+        </form>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn open-account-btn" aria-label="Account Login" title="Login / Account">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="icon-btn open-cart-btn" aria-label="Open Shopping Cart" title="Shopping Cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          <span class="cart-badge">0</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="active">Home</a>
+    <a href="products.html">Tablets</a>
+    <a href="#categories">Categories</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill"><span class="dot"></span> Explore Technology. Experience Innovation.</div>
+          <h1 class="hero-title">Discover Your <span class="gradient-text">Next Level</span> of Technology</h1>
+          <p class="hero-subtitle">Powerful Tablets. Stunning Displays. Limitless Possibilities. Official flagship tablets delivered across Pakistan with trusted warranty and PKR pricing.</p>
+          <div class="hero-cta">
+            <a href="products.html" class="btn btn-primary btn-lg">Shop Now</a>
+            <a href="#featured" class="btn btn-secondary btn-lg">Explore Products</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item"><strong>100%</strong><span>Original Devices</span></div>
+            <div class="stat-item"><strong>24–72h</strong><span>Nationwide Delivery</span></div>
+            <div class="stat-item"><strong>12 Mo</strong><span>Official Warranty</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="floating-chip top-left">
+            <strong>AMOLED 120Hz</strong>
+            <span>Ultra-Smooth Displays</span>
+          </div>
+          <div class="hero-device-frame">
+            <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=1000&q=85" alt="Premium Flagship Tablet at TECH ZONE">
+          </div>
+          <div class="floating-chip bottom-right">
+            <strong>Rs. 85,000+</strong>
+            <span>Demo PKR Pricing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">Curated Lineup</div>
+            <h2 class="section-title">Featured Tablets</h2>
+            <p class="section-subtitle">Our top-rated flagship and performance tablets engineered for creators, students, and professionals.</p>
+          </div>
+          <a href="products.html" class="btn btn-secondary">View All Tablets →</a>
+        </div>
+        <div class="products-grid" id="featuredProductsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Shop By Brand / Categories -->
+    <section class="section-sm" id="categories">
+      <div class="container">
+        <div class="section-header center">
+          <div class="eyebrow">Top Brands</div>
+          <h2 class="section-title">Shop By Brand</h2>
+          <p class="section-subtitle">Select your favorite global tablet brand to explore its complete lineup.</p>
+        </div>
+        <div class="brands-grid">
+          <a href="products.html?brand=Samsung" class="brand-card"><h3>Samsung</h3><span>Galaxy Tab Series</span></a>
+          <a href="products.html?brand=Apple" class="brand-card"><h3>Apple</h3><span>iPad Pro &amp; Air</span></a>
+          <a href="products.html?brand=Xiaomi" class="brand-card"><h3>Xiaomi</h3><span>Pad &amp; Redmi Pad</span></a>
+          <a href="products.html?brand=Lenovo" class="brand-card"><h3>Lenovo</h3><span>Tab P Series</span></a>
+          <a href="products.html?brand=OnePlus" class="brand-card"><h3>OnePlus</h3><span>OnePlus Pad 2</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Selling Tablets -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">Customer Favorites</div>
+            <h2 class="section-title">Best Selling Tablets</h2>
+            <p class="section-subtitle">Most loved tablets across Pakistan for display clarity, battery endurance, and value.</p>
+          </div>
+          <a href="products.html" class="btn btn-ghost">Explore Catalog</a>
+        </div>
+        <div class="products-grid" id="bestSellersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Special Discount Banner -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-content">
+            <div class="eyebrow">Limited Time Offer</div>
+            <h2>Save Up to 15% on Flagship Creator Tablets</h2>
+            <p>Upgrade your workflow with a premium stylus-ready tablet today. Enjoy free insured delivery anywhere in Pakistan with code <span class="promo-code">TECH15</span>.</p>
+            <a href="products.html" class="btn btn-primary btn-lg">Claim Offer Now</a>
+          </div>
+          <div style="text-align:center;position:relative;z-index:1;">
+            <div style="font-family:var(--font-display);font-size:3.6rem;font-weight:700;color:var(--accent-bright);line-height:1;">15%</div>
+            <div style="color:var(--text-secondary);letter-spacing:0.12em;text-transform:uppercase;font-size:0.85rem;">Seasonal Savings</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">Just Landed</div>
+            <h2 class="section-title">New Arrivals</h2>
+            <p class="section-subtitle">Experience the latest tablet hardware featuring next-gen silicon and 144Hz displays.</p>
+          </div>
+        </div>
+        <div class="products-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Why Choose TECH ZONE -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header center">
+          <div class="eyebrow">The TECH ZONE Advantage</div>
+          <h2 class="section-title">Why Choose TECH ZONE?</h2>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>100% Authentic Devices</h3>
+            <p>Every tablet is factory-sealed, verified, and backed by transparent warranty coverage.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Fast Pakistan Shipping</h3>
+            <p>Rapid, insured doorstep delivery to Karachi, Lahore, Islamabad, and 200+ cities nationwide.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3>Flexible Payments</h3>
+            <p>Choose Cash on Delivery, Bank Transfer, JazzCash, or EasyPaisa at checkout.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎧</div>
+            <h3>Dedicated Support</h3>
+            <p>Friendly tech specialists ready to help you pick the right tablet for study, work, or gaming.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header center">
+          <div class="eyebrow">Verified Buyers</div>
+          <h2 class="section-title">What Our Customers Say</h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>"Ordered the Galaxy Tab S10 Ultra to Lahore. Arrived in 48 hours, factory sealed with S Pen intact. Easily the cleanest tech buying experience I've had."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AR</div>
+              <div><strong>Ali Raza</strong><span>Lahore • Tab S10 Ultra</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>"The iPad Pro 13 display is unbelievable for my illustration work. Customer service confirmed stock on WhatsApp within minutes."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SF</div>
+              <div><strong>Sana Fatima</strong><span>Karachi • iPad Pro 13</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>"Bought the Redmi Pad Pro for university lectures and note-taking. Amazing battery life and very fair PKR pricing."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">HK</div>
+              <div><strong>Hamza Khan</strong><span>Islamabad • Redmi Pad Pro</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header center">
+          <div class="eyebrow">Need Help?</div>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-question">Are all tablets at TECH ZONE original and sealed?<span class="plus">+</span></button>
+            <div class="faq-answer">Yes, every tablet listed on TECH ZONE is a genuine, factory-sealed device sourced through trusted distributors.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Do you offer Cash on Delivery in Pakistan?<span class="plus">+</span></button>
+            <div class="faq-answer">Yes, Cash on Delivery is available across major Pakistani cities along with Bank Transfer, JazzCash, and EasyPaisa options in our checkout demo.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">How long does delivery take?<span class="plus">+</span></button>
+            <div class="faq-answer">Orders to Karachi, Lahore, Islamabad, and Rawalpindi typically arrive within 1–2 working days. Other cities receive delivery within 2–4 working days.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Are the displayed PKR prices final?<span class="plus">+</span></button>
+            <div class="faq-answer">All prices shown in this demo store are sample Pakistani Rupee (PKR) prices and can be easily updated directly in <code>js/script.js</code>.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="eyebrow">Stay Updated</div>
+          <h2>Get Exclusive Tablet Drops &amp; Deals</h2>
+          <p>Subscribe for early access to new arrivals, price drops, and flash sales across Pakistan.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom:14px;">
+            <span class="brand-mark">TZ</span>
+            <span>TECH <em>ZONE</em></span>
+          </a>
+          <p>Explore Technology. Experience Innovation. Pakistan's modern destination for premium flagship and productivity tablets.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Tablets</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Top Brands</h4>
+          <ul>
+            <li><a href="products.html?brand=Samsung">Samsung Galaxy Tab</a></li>
+            <li><a href="products.html?brand=Apple">Apple iPad</a></li>
+            <li><a href="products.html?brand=Xiaomi">Xiaomi &amp; Redmi Pad</a></li>
+            <li><a href="products.html?brand=Lenovo">Lenovo Tab</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="contact.html">Karachi &amp; Nationwide Support</a></li>
+            <li><a href="contact.html">support@techzone.pk</a></li>
+            <li><a href="contact.html">+92 300 1234567</a></li>
+            <li><a href="#featured">Mon–Sat: 10 AM – 9 PM PKT</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 TECH ZONE. All rights reserved.</span>
+        <span>Demo E-Commerce Store • Built with HTML5, CSS3 &amp; Vanilla JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
